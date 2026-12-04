@@ -1,0 +1,15 @@
+[package]
+name = "nyxsh"
+version = "0.5.0"
+edition = "2021"
+description = "A Unix shell for Linux system administration"
+license = "MIT"
+
+[dependencies]
+libc = "0.2"
+rustyline = "14"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

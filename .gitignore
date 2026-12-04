@@ -50,3 +50,17 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Rust / Cargo build artifacts
+/target/
+
+# Common editor, OS, and local environment files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
